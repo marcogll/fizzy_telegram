@@ -17,6 +17,9 @@
 
 <h1 align="center">Fizzy Manager</h1>
 
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 <p align="center">
   Sistema de gestión de tareas Fizzy con integración a Telegram para el bot Talia.
 </p>
